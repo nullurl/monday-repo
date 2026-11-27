@@ -1,0 +1,1 @@
+Monday is the week's loading screen: nothing works, everything buffers, and the skip button is greyed out.
